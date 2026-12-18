@@ -1,43 +1,22 @@
-# 📱 Wonderful Mobile 🌸
+<div align="center">
+  <img src="https://raw.githubusercontent.com/wonderful-mobile/wonderful_manager/main/docs/assets/logo.svg" alt="Wonderful Mobile" width="84" height="84" />
+  <h1>Wonderful Mobile</h1>
+  <p>Open-source Android kernels, low-level tooling, and hardware utilities. Part of <a href="https://techtransthai.org/campaigns/wonderful-mobile/">TechTransThai</a>.</p>
+</div>
 
-*Formerly known as **galaxybuild-project***  
-**Make your device more wonderful.**
+## Active Projects
 
----
+| Repository | Target | Summary |
+| --- | --- | --- |
+| [wonderful_manager](https://github.com/wonderful-mobile/wonderful_manager) | Android 10+ (API 29+) | Kotlin + Jetpack Compose kernel manager, hardware telemetry viewer, audited script modules, per-app profiles, and AnyKernel3 flasher. |
+| [android_kernel_google_zumapro](https://github.com/wonderful-mobile/android_kernel_google_zumapro) | Google Pixel 9 series (`zumapro` / Tensor G4) | Linux 6.1 kernel for Android 16–17 with `dm-verity` intact, KernelSU-Next, SUSFS, NoMount, BBRv3, and KVM/pKVM tuning. |
+| [android_kernel_samsung_exynos9810](https://github.com/wonderful-mobile/android_kernel_samsung_exynos9810) | Samsung Galaxy S9 / S9+ / Note 9 (`exynos9810`) | Linux 4.9.337 kernel with KernelSU-Next + SUSFS (UAPI 5), EL2 KVM, charging & voltage controls, and signed `build_info`. |
+| [android_kernel_samsung_a23xq](https://github.com/wonderful-mobile/android_kernel_samsung_a23xq) | Samsung Galaxy A23 5G (`a23xq` / Snapdragon 695) | Linux 5.4 kernel for Android 14 with KernelSU-Next, SUSFS, BPF backports, and latency/battery tuning. |
+| [docs](https://github.com/wonderful-mobile/docs) · [toolchain](https://github.com/wonderful-mobile/toolchain) · [tools](https://github.com/wonderful-mobile/tools) | Supporting repos | Build documentation, toolchains, and helper utilities. |
 
-## 🌟 What is Wonderful Mobile?
+## Links & Contact
 
-Wonderful Mobile is part of the **[TechTransThai](https://techtransthai.org/campaigns/wonderful-mobile/)**, dedicated to enhancing Android smartphones through custom kernels, low-level tools, and developer-focused utilities.
-
-We build projects with love and passion for the Android and FOSS community.
-
----
-
-## 📱 Current Projects
-
-- **[Wonderful Kernel](https://github.com/wonderful-mobile/android_kernel_samsung_a23xq)** for **Samsung Galaxy A23 5G**
-- **XXTR** with **SuSFS/KernelSU Next** support for **Exynos 9810**
-
-And many more coming soon...
-
----
-
-## 💌 Contact
-
-For questions, issues, or collaboration:
-
-📧 **Email:** [blueskychan@techtransthai.org](mailto:blueskychan@techtransthai.org)  
-🔗 **Forge mirror:** [forge.techtransthai.org/wonderful-mobile](https://forge.techtransthai.org/wonderful-mobile)
-
----
-
-## 📢 Community
-
-Stay up to date with news and connect with other developers:
-
-- 📢 [Telegram Channel](https://t.me/wonderful_mobile_project)
-- 💬 [Telegram Group Chat](https://t.me/wonderful_mobile_chat)
-
----
-
-🛠️ *Built with heart by passionate Android devs at Wonderful Mobile.*
+- **Campaign page:** [techtransthai.org/campaigns/wonderful-mobile](https://techtransthai.org/campaigns/wonderful-mobile/)
+- **Forge mirror:** [forge.techtransthai.org/wonderful-mobile](https://forge.techtransthai.org/wonderful-mobile)
+- **Telegram:** [Channel](https://t.me/wonderful_mobile_project) · [Group Chat](https://t.me/wonderful_mobile_chat)
+- **Email:** [blueskychan@techtransthai.org](mailto:blueskychan@techtransthai.org)
